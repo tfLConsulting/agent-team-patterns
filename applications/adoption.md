@@ -1,28 +1,25 @@
 # Adopt by designing locally
 
-Give a new repo access to this library and ask it to reason from the principles. Do not import the library's own work records as your backlog or install all of its historical skills.
+Use this kit to bring a new project to its first working slice or improve an existing project in place. Give the agent an accessible copy of this library. Read the [operating cycle](../principles/operating-cycle.md) and open the applicable guidance below. Work in the project's ordinary records.
 
-## Prompt to use in another repository
+## Bootstrap a new project
 
-> Read the Agent Team Patterns library's README, operating cycle, and design considerations. Treat it as a design reference. Inspect this repository's existing instructions, state, tests, release process, and unfinished work. Preserve its current authority and privacy boundaries. Propose the smallest useful planning, execution, and disposition approach for this project, explaining the choices and rejected alternatives. Identify canonical records, workstreams, task acceptance, evidence, residuals, and decision rights. Preserve useful existing execution arrangements. Choose manual, scheduled, or event-driven execution and PR or other records according to the project's needs; explain those choices. Implement the authorised, reversible local parts and demonstrate one bounded cycle with inspectable evidence. Do not invent successful outcomes or independent review. Keep this project's confidential material here; write nothing back to the reference library.
+1. Define the person, outcome, constraints and first observable slice. Identify who can choose direction and accept results.
+2. Establish the minimum authoritative records for the next task, decisions and outcomes. One file may cover all three. Describe how to find eligible work and what a completed task must show.
+3. Build that first slice with the project's normal entry point and a check that would catch one likely mistake. Record how a fresh checkout runs it.
+4. Restart the session. Ask it to find the next task, recover the reason for a design choice and exercise the check using the documented path.
 
-Supply an actual checkout path or accessible URL for the library. A reference alone does not give an agent access to a private repo or to tools it lacks.
+## Improve an existing project
 
-## Discover before installing
+1. Use an isolated checkout. Find the actual commands, task queue and decision owners. Follow one active task and one recently completed task through the corresponding work and evidence. Use a representative example and record any gaps in the baseline.
+2. Identify what caused a wrong next action, repeated work, a poor result or a failed run. Use the normal entry point to reproduce mechanical failures and keep the repair proportional to what you observe.
+3. Make the smallest change in the owning record, tool or instruction. Keep the project’s existing queue and evidence paths where they work. For product quality work, use the [design exploration and reuse loop](design-exploration.md).
+4. Repeat the same journey. Include one inconvenient case: an occupied resource, a missing decision, a superseded premise or incomplete evidence. Verify the result served by the instance you just started or built. An earlier instance can still answer a probe. Show what the next session can reconstruct from the ordinary entry points.
 
-1. What outcome matters, for whom, and how could we tell it improved?
-2. What work and commitments already exist? Where is current state authoritative?
-3. Who can decide direction, accept results, and authorise external actions?
-4. Which failures matter, what controls exist, and what can remain untested?
-5. What can the runtime read, write, review, and execute? What persists when it exits?
-6. How often does useful work arise, and what limits review and attention?
+## Choose tools as needed
 
-Choose an initial scope that exposes the important design choices: a standalone task, a workstream, or a service occurrence may fit. Use [templates](../templates/README.md) as prompts. Avoid inventing mandatory fields that nobody reads. Explain why each constraint exists, how to detect violations, and when to retire it.
+Start with the project's existing commands. The [tool catalog](../tools/README.md) has optional tools with prerequisites and scope. If a tool helps only on one stack or workflow, state that boundary. Build a local tool when a specific recurring failure warrants it. Promote it after another use demonstrates a shared need.
 
-## Pilot one cycle
+## Disposition
 
-Capture a bounded task; preserve the contract; run in the chosen environment; produce evidence; assess residuals; record a disposition and whether it was applied. Stop and restart once to test whether another session can reconstruct the state. Check that changed findings reach the right reader and that accepted work is distinguishable from observed benefit.
-
-Adapt after the pilot. Add a validator for recurring mechanical mistakes, independent review for consequential assumptions, or a shared store for actual concurrency. Add or retain automation when usefulness, recovery, and decision capacity are supported by the pilot evidence. Remove any structure whose cost exceeds the problem it solves. Use the [policy choices](policy-choices.md) and [contrasting cases](../examples/design-cases.md) to challenge defaults. Include a changed-premise or partial-evidence case in the pilot, not just successful closure.
-
-**Adoption evidence:** a cold session can find the next eligible action, verify a result, explain a pending decision, and resume without guessing. A folder tree or a green setup script does not establish adoption.
+Record what improved, what remains unknown, and the next eligible action in the existing task or work record. A fresh session should be able to find this record and act on it. If the result depends on user judgment or another environment, name that future observation and keep its outcome open. Revisit any added process that costs more attention than the mistakes it prevents.

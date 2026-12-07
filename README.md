@@ -1,12 +1,16 @@
 # Agent Team Patterns
 
-A design library for organising agent-assisted work around **planning, execution, and disposition**. Use it to help Codex, Claude Code, or a human design a way of working that fits a particular repository.
+An adoption kit and design library for agent-assisted projects. Use it to bring a new checkout to its first working slice or improve how an existing project chooses, executes and reviews work.
 
 The main contribution is the reasoning: what deserves attention, what evidence supports a decision, how controls reduce risk, and how information survives between sessions. Roles, queues, branches, pull requests, and schedules are possible applications of those principles. None is a prerequisite.
 
 ## Start here
 
-- [Adopt in a new repository](applications/adoption.md): a prompt and discovery process starting from the project's needs.
+[Install the project adoption guide](tools/install-guide/README.md) in a local Git checkout, then open it with your agent. The same guide covers first builds and existing projects.
+
+- [Bootstrap or improve a project](applications/adoption.md): choose the first useful change and prove it through normal work.
+- [Explore designs and reuse lessons](applications/design-exploration.md): compare consequential decisions and put findings in the next task’s path.
+- [Optional tools](tools/README.md): use the helpers that fit the project.
 - [The operating cycle](principles/operating-cycle.md): vocabulary, planning, bounded execution, and disposition.
 - [Design considerations](principles/README.md): attention, consequences, tests, residuals, information, recovery, and cost.
 - [Choose an application](applications/README.md): manual files, branch-based work, review queues, or scheduled execution.
@@ -26,4 +30,4 @@ The [earlier methodology](methodology/README.md), [skills](skills/), [agent exam
 
 ## Working on this library
 
-This repo uses [a small manual work record](work/README.md). It has no scheduler or live project interface. Read [AGENTS.md](AGENTS.md) for contribution and privacy rules. MIT licensed; see [LICENSE](LICENSE).
+Run `make check` for the installer, HTTP smoke tool and ledger examples. This repo uses [a small manual work record](work/README.md). It has no scheduler or live project interface. Read [AGENTS.md](AGENTS.md) for contribution and privacy rules. MIT licensed; see [LICENSE](LICENSE).

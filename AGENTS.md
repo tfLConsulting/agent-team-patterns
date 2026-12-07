@@ -1,6 +1,6 @@
 # Working on Agent Team Patterns
 
-This is a public design library, not an installed agent framework. Read README.md,
+This is a public project adoption kit and design library. Read README.md,
 work/README.md, and the relevant principle/application before changing content.
 CLAUDE.md points here; historical role briefs and commands do not govern normal work.
 
